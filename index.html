@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="icon" href="img/flowers.png" type="image/png">
+  <title>Para ti</title>
+</head>
+<body>
+  <audio id="cancion" src="sound/vivo.mp3" preload="auto"></audio>
+  <svg width="0" height="0" style="position:absolute"><defs id="colores"></defs></svg>
+
+  <section id="portada">
+    <svg class="esquina arriba" viewBox="0 0 300 300"></svg>
+    <svg class="esquina abajo" viewBox="0 0 300 300"></svg>
+    <div class="tarjeta">
+      <p class="sobre">un pequeño detalle</p>
+      <h1>Para ti</h1>
+      <div class="adorno">✦</div>
+      <button id="abrir">Abrir</button>
+    </div>
+  </section>
+
+  <h2 class="titulo">Porque te gustaron,<br>esto es para ti</h2>
+  <svg id="jardin" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMax meet"></svg>
+  <div id="letra"></div>
+  <div id="reloj" hidden></div>
+  <script src="letras.js"></script>
+  <script src="anim.js"></script>
+</body>
+</html>
